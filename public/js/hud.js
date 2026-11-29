@@ -2,7 +2,7 @@
 import { GAME, CARS, CHASE } from '../shared/config.js?v=11'
 import { speedOf } from '../shared/physics.js?v=11'
 import { RUN } from '../shared/runner.js?v=11'
-import { t } from './i18n.js?v=11'
+import { t } from './i18n.js?v=12'
 
 const $ = id => document.getElementById(id)
 const COLORS = ['#ff5a1f', '#3b8cff', '#f2c230', '#36c37a', '#f07acb', '#eeeeee', '#9b6bff', '#ff8a1f']

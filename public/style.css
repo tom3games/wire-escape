@@ -651,3 +651,7 @@ body.touch .reward { top: 30%; }
   .results .rfoot .btns .btn { min-height: 36px; }
   #results #tmSupport { margin: 0 !important; min-height: 36px !important; white-space: nowrap; }
 }
+
+/* 結果画面の左上の家ボタン（タイトルへ） */
+.btn.homeIcon { position: fixed; left: max(10px, env(safe-area-inset-left)); top: max(10px, env(safe-area-inset-top)); width: 44px; height: 44px; min-height: 0; padding: 0; margin: 0; display: grid; place-items: center; z-index: 12; }
+.btn.homeIcon svg { width: 24px; height: 24px; }
