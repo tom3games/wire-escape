@@ -20,7 +20,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <!-- style.css はロード画面の裏で読む（描画を止めない）。ロード画面は下の <style> だけで出る。フォントはスクリプトが揃ってから頼む -->
-<link rel="stylesheet" href="style.css?v=15" media="print" onload="this.media='all';window.__cssOk=1">
+<link rel="stylesheet" href="style.css?v=16" media="print" onload="this.media='all';window.__cssOk=1">
 <style>
   /* ロード画面: 警察無線の周波数を合わせている間に街を読み込む。style.css を待たずに出すのでここに書く */
   #loader { position: fixed; inset: 0; z-index: 100; isolation: isolate; background: #0d0f12; color: #f3f1ea; overflow: hidden;
@@ -142,7 +142,7 @@
 <!-- 先読みは importmap の後に置く（前に置くと Chrome が "three" を解決できず起動しない。2026-11-03 公開版で踏んだ） -->
 <link rel="modulepreload" href="vendor/three.module.js">
 <link rel="modulepreload" href="vendor/three.core.js">
-<link rel="modulepreload" href="js/main.js?v=12">
+<link rel="modulepreload" href="js/main.js?v=13">
 </head>
 <body>
 <!-- ロード画面（読み込みが全部終わるまで。main.js が消す） -->
@@ -363,6 +363,7 @@
       <div class="earn" id="rEarn"></div>
       <div class="btns">
         <button id="btnAgain" class="btn primary" data-t="again"></button>
+        <span class="xw"><a id="btnRX" class="xSq" target="_blank" rel="noopener" aria-label="Xでポスト" data-aria="post"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 6.932ZM17.61 20.644h2.039L6.486 3.24H4.298Z"/></svg></a></span>
         <button id="btnRGarage" class="btn hidden" data-t="toGarage"></button>
         <button id="btnRTitle" class="btn ghost homeIcon" data-aria="toTitleA" aria-label="タイトルへ"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11l8-7 8 7M6 10v10h12V10" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
       </div>
@@ -370,7 +371,7 @@
   </div>
 </section>
 
-<script type="module" src="js/main.js?v=12"></script>
+<script type="module" src="js/main.js?v=13"></script>
 <script src="support.js?v=4" data-ja="ロープ" data-en="a rope"></script>
 <script>(function(){var b=document.getElementById("btnHowto"),s=document.getElementById("btnOffline");if(!b||!s)return;function f(){b.setAttribute("aria-label",/[ぁ-んァ-ヶ一-龠]/.test(s.textContent)?"遊び方":"How to play")}f();new MutationObserver(f).observe(s,{childList:true,characterData:true,subtree:true})})()</script>
 </body>

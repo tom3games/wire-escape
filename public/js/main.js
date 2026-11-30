@@ -815,6 +815,8 @@ function showResults(data = null) {
   $('btnAgain').dataset.t = onlineRace && !isHost ? 'waitRematch' : 'again'
   $('btnRGarage').dataset.t = onlineRace ? 'toLobby' : 'toGarage'
   applyI18n($('results'))
+  { const stx = mine ? stamp.textContent : ''; const tx = `WIRE ESCAPE  ${$('rTitle').textContent}${stx ? ' / ' + stx : ''}`
+    $('btnRX').href = 'https://x.com/intent/post?text=' + encodeURIComponent(tx) + '&url=' + encodeURIComponent('https://tom3games.com/play/wire-escape/') }
   show('results')
 }
 function fmtClock(s) { const m = Math.floor(s / 60), r = Math.floor(s - m * 60); return `${m}:${String(r).padStart(2, '0')}` }

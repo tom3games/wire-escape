@@ -655,3 +655,7 @@ body.touch .reward { top: 30%; }
 /* 結果画面の左上の家ボタン（タイトルへ） */
 .btn.homeIcon { position: fixed; left: max(10px, env(safe-area-inset-left)); top: max(10px, env(safe-area-inset-top)); width: 44px; height: 44px; min-height: 0; padding: 0; margin: 0; display: grid; place-items: center; z-index: 12; }
 .btn.homeIcon svg { width: 24px; height: 24px; }
+
+.xw { display: flex; flex: 0 0 auto; }
+.xSq { width: 48px; min-height: 44px; display: grid; place-items: center; border-radius: 10px; background: #000; color: #fff; border: 2px solid rgba(255,255,255,.35); text-decoration: none; cursor: pointer; -webkit-tap-highlight-color: transparent; }
+.xSq svg { width: 44%; height: 44%; fill: currentColor; }
