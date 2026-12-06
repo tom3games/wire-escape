@@ -663,3 +663,6 @@ body.touch .reward { top: 30%; }
 /* 背の低い画面: スタート画面の広告の上下の余白を詰める（広告の枠 #tmStartAd は横丁が足す） */
 @media (max-height:720px){#tmStartAd{margin-top:26px!important;margin-bottom:12px!important}}
 @media (max-height:600px) and (min-height:441px){.logo{font-size:clamp(34px,min(9vw,8.5vh),92px)}.hazard{margin-bottom:6px}}
+/* 背の低いスマホ: 結果の下に広告が入る場所をあけるため、他の人の成績の2行目は畳む（自分の行は残す）。判子が降りてくる途中に上へはみ出さない */
+@media (max-height:700px) and (max-width:520px){.rtable tr:not(.me) > td.s:nth-child(3){display:none}.rtable tr:not(.me) > td.n{grid-row:1}}
+@media (max-height:700px) and (max-width:520px){@keyframes stamp{0%{opacity:0;transform:rotate(10deg) scale(1.2)}100%{opacity:1;transform:rotate(10deg) scale(1)}}}
